@@ -1,9 +1,8 @@
 Welcome to the asa_workshop wiki!
 
+## Installation
 
-#Installation
-
-"""
-Pip Install .
-
-"""
+To install this package run:
+```
+pip install .
+```
